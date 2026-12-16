@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+
+<html lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Jus Jeruk - Juice Friend</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "primary-fixed": "#3ba8f2",
+                    "on-primary-container": "#00253c",
+                    "on-primary-fixed": "#000000",
+                    "primary-fixed-dim": "#249be3",
+                    "tertiary": "#6149b2",
+                    "inverse-primary": "#3ba8f2",
+                    "tertiary-container": "#b7a4ff",
+                    "inverse-on-surface": "#9a9d9f",
+                    "tertiary-fixed": "#b7a4ff",
+                    "outline": "#737779",
+                    "surface-container-highest": "#d8dee1",
+                    "secondary-dim": "#604e00",
+                    "primary-container": "#3ba8f2",
+                    "on-surface": "#2b2f31",
+                    "primary-dim": "#005481",
+                    "error": "#b31b25",
+                    "secondary-fixed-dim": "#ecc300",
+                    "surface-dim": "#cfd5d8",
+                    "on-primary": "#ebf4ff",
+                    "tertiary-dim": "#543ca5",
+                    "on-secondary-fixed": "#423500",
+                    "on-background": "#2b2f31",
+                    "on-tertiary-container": "#351685",
+                    "surface-container-high": "#dee3e6",
+                    "on-secondary": "#fff2d0",
+                    "surface-container-lowest": "#ffffff",
+                    "surface-bright": "#f4f7f9",
+                    "on-error": "#ffefee",
+                    "tertiary-fixed-dim": "#aa93ff",
+                    "secondary": "#6e5a00",
+                    "on-secondary-fixed-variant": "#635100",
+                    "on-tertiary-fixed-variant": "#3e228e",
+                    "on-tertiary": "#f7f0ff",
+                    "secondary-container": "#fcd000",
+                    "outline-variant": "#aaaeb0",
+                    "secondary-fixed": "#fcd000",
+                    "inverse-surface": "#0b0f10",
+                    "error-dim": "#9f0519",
+                    "background": "#f4f7f9",
+                    "surface-container": "#e4e9eb",
+                    "on-error-container": "#570008",
+                    "surface-variant": "#d8dee1",
+                    "on-tertiary-fixed": "#1b0056",
+                    "on-secondary-container": "#584800",
+                    "error-container": "#fb5151",
+                    "surface-tint": "#006093",
+                    "primary": "#006093",
+                    "surface-container-low": "#edf1f3",
+                    "on-primary-fixed-variant": "#002f4b",
+                    "on-surface-variant": "#585c5e",
+                    "surface": "#f4f7f9"
+            },
+            "borderRadius": {
+                    "DEFAULT": "1rem",
+                    "lg": "2rem",
+                    "xl": "3rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Plus Jakarta Sans"],
+                    "body": ["Plus Jakarta Sans"],
+                    "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .glass-nav {
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+        .liquid-gradient {
+            background: linear-gradient(135deg, #006093 0%, #3ba8f2 100%);
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body selection:bg-secondary-container">
+<!-- Top Navigation -->
+<nav class="fixed top-0 w-full z-50 bg-white/80 dark:bg-slate-900/80 backdrop-blur-xl shadow-sm dark:shadow-none">
+<div class="max-w-7xl mx-auto flex justify-between items-center px-8 h-20">
+<div class="text-2xl font-black text-sky-700 dark:text-sky-400 tracking-tighter">Juice Friend</div>
+<div class="hidden md:flex gap-8 items-center">
+<a class="text-slate-500 dark:text-slate-400 hover:text-sky-600 transition-transform duration-300 hover:scale-105" href="#">Beranda</a>
+<a class="text-sky-700 dark:text-sky-300 border-b-2 border-sky-500 pb-1 transition-transform duration-300 hover:scale-105" href="#">Menu</a>
+<a class="text-slate-500 dark:text-slate-400 hover:text-sky-600 transition-transform duration-300 hover:scale-105" href="#">Tentang</a>
+<a class="text-slate-500 dark:text-slate-400 hover:text-sky-600 transition-transform duration-300 hover:scale-105" href="#">Kontak</a>
+</div>
+<button class="bg-secondary-container text-on-secondary-container px-6 py-2.5 rounded-full font-bold hover:scale-105 transition-transform duration-300 active:scale-95 shadow-lg shadow-primary/10">
+                Pesan Sekarang
+            </button>
+</div>
+</nav>
+<main class="pt-32 pb-24 px-6 md:px-8 max-w-7xl mx-auto">
+<!-- Back Button -->
+<a class="inline-flex items-center gap-2 mb-12 text-on-surface-variant hover:text-primary transition-colors font-semibold group" href="#">
+<span class="material-symbols-outlined transition-transform group-hover:-translate-x-1">arrow_back</span>
+            Kembali ke Menu
+        </a>
+<!-- Product Detail Bento Grid Layout -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start">
+<!-- Left: Hero Image Section (Bento Cell 1) -->
+<div class="lg:col-span-7 relative group">
+<!-- Background Decoration -->
+<div class="absolute -top-10 -left-10 w-64 h-64 bg-primary-container/20 rounded-full blur-3xl -z-10"></div>
+<div class="absolute -bottom-10 -right-10 w-48 h-48 bg-secondary-container/20 rounded-full blur-3xl -z-10"></div>
+<div class="relative rounded-lg overflow-hidden aspect-[4/5] md:aspect-[16/10] bg-surface-container-low p-4">
+<img alt="Jus Jeruk Segar" class="w-full h-full object-cover rounded-lg shadow-xl" data-alt="Close-up high-quality photo of a chilled glass of orange juice with condensation, fresh orange slices nearby, bright sunny morning lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBALgvooFwxA40OFWZB0-C9ZMs8PDjgpHK1dhOscYmNChaKCjhKjZe3Xt_NsRnkWjs4ayIiv1yx8h8UtOpiVBR-khNCbDqQTtKMFCZiBYGrVccMHur2KscP_UpMNxDce6t1p2_5Y1BRpisp0JZeKDJWUfcKnFFXLhKBgC6OF6j-I8sVYtletX9CMa4a_XcY4J50cbZ4UHO8mTlV8YeFCHyDVZsZS__-cmm_GS9Zdt3Twi2B3I3D5xQsB5gPj6cdpDLJUyXytGmFWe2K"/>
+<!-- Freshness Badge -->
+<div class="absolute top-8 left-8 flex gap-3">
+<span class="bg-tertiary-container text-on-tertiary-container px-4 py-1.5 rounded-full text-sm font-bold shadow-sm">Cold Pressed</span>
+<span class="bg-white/90 backdrop-blur text-primary px-4 py-1.5 rounded-full text-sm font-bold shadow-sm">100% Organik</span>
+</div>
+</div>
+</div>
+<!-- Right: Details Section (Bento Cell 2) -->
+<div class="lg:col-span-5 flex flex-col gap-8">
+<div>
+<h1 class="text-5xl md:text-6xl font-black text-on-surface tracking-tight leading-tight mb-4">
+                        Jus <span class="text-primary">Jeruk</span>
+</h1>
+<div class="flex items-center gap-2 mb-6">
+<div class="flex text-secondary-fixed-dim">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star_half</span>
+</div>
+<span class="text-on-surface-variant font-label font-medium">(48 Ulasan)</span>
+</div>
+<p class="text-xl text-on-surface-variant leading-relaxed font-medium">
+                        Jus jeruk segar yang diperas langsung dari buah pilihan terbaik. Setiap tegukan membawa kesegaran alami yang kaya akan Vitamin C untuk menjaga stamina tubuh Anda.
+                    </p>
+</div>
+<!-- Product Attributes -->
+<div class="grid grid-cols-2 gap-4">
+<div class="bg-surface-container-low p-5 rounded-lg border border-outline-variant/10">
+<span class="material-symbols-outlined text-primary mb-2">energy_savings_leaf</span>
+<h4 class="font-bold text-on-surface mb-1">Energi</h4>
+<p class="text-sm text-on-surface-variant font-label">120 kkal per 250ml</p>
+</div>
+<div class="bg-surface-container-low p-5 rounded-lg border border-outline-variant/10">
+<span class="material-symbols-outlined text-primary mb-2">eco</span>
+<h4 class="font-bold text-on-surface mb-1">Kemasan</h4>
+<p class="text-sm text-on-surface-variant font-label">Botol Kaca Ramah Lingkungan</p>
+</div>
+</div>
+<!-- Price and Action -->
+<div class="bg-surface-container-lowest p-8 rounded-lg shadow-sm border border-outline-variant/10 flex flex-col gap-6">
+<div class="flex items-baseline justify-between">
+<span class="text-on-surface-variant font-label font-semibold">Harga</span>
+<span class="text-4xl font-black text-on-surface">IDR 12.000</span>
+</div>
+<div class="space-y-4">
+<button class="w-full bg-secondary-container text-on-secondary-container py-5 rounded-full font-bold text-lg hover:scale-[1.02] transition-transform duration-300 active:scale-95 shadow-xl shadow-secondary/20 flex justify-center items-center gap-3">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">shopping_bag</span>
+                            Pesan Sekarang
+                        </button>
+<p class="text-center text-sm text-on-surface-variant font-label">Tersedia untuk pengiriman instan</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Secondary Content: Bento Style Ingredients & Process -->
+<section class="mt-24">
+<h2 class="text-3xl font-black mb-12 text-center">Mengapa Memilih Jus Kami?</h2>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Card 1 -->
+<div class="bg-surface-container-low p-10 rounded-lg relative overflow-hidden group">
+<div class="absolute -right-4 -bottom-4 opacity-5 transform group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-[120px]">nutrition</span>
+</div>
+<h3 class="text-2xl font-bold mb-4">Padat Nutrisi</h3>
+<p class="text-on-surface-variant font-medium">Proses peras dingin (cold-press) kami menjaga nutrisi buah tetap utuh tanpa teroksidasi oleh panas mesin.</p>
+</div>
+<!-- Card 2 -->
+<div class="bg-primary text-on-primary p-10 rounded-lg shadow-xl shadow-primary/20">
+<h3 class="text-2xl font-bold mb-4">Tanpa Gula Tambahan</h3>
+<p class="opacity-90 font-medium">Rasa manis yang Anda rasakan murni berasal dari kematangan buah yang dipilih dengan standar ketat kualitas Juice Friend.</p>
+</div>
+<!-- Card 3 -->
+<div class="bg-surface-container-low p-10 rounded-lg relative overflow-hidden group">
+<div class="absolute -right-4 -bottom-4 opacity-5 transform group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-[120px]">local_shipping</span>
+</div>
+<h3 class="text-2xl font-bold mb-4">Segar Setiap Hari</h3>
+<p class="text-on-surface-variant font-medium">Dibuat hanya berdasarkan pesanan. Kami menjamin produk tidak mengendap lebih dari 24 jam sebelum sampai ke tangan Anda.</p>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full py-16 bg-sky-600 dark:bg-sky-900 text-white font-body">
+<div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-12 px-8">
+<div class="md:col-span-1">
+<div class="text-3xl font-black text-white italic mb-6">Juice Friend</div>
+<p class="text-sky-100/80 leading-relaxed font-medium">Segarkan Harimu dengan Penuh Rasa. Pilihan terbaik untuk gaya hidup sehat Anda.</p>
+</div>
+<div class="flex flex-col gap-4">
+<h4 class="font-bold text-yellow-400 mb-2">Tautan</h4>
+<a class="text-sky-100/80 hover:text-white hover:translate-x-1 transition-all" href="#">Beranda</a>
+<a class="text-yellow-400 font-bold hover:translate-x-1 transition-all" href="#">Menu</a>
+<a class="text-sky-100/80 hover:text-white hover:translate-x-1 transition-all" href="#">Tentang</a>
+<a class="text-sky-100/80 hover:text-white hover:translate-x-1 transition-all" href="#">Kontak</a>
+</div>
+<div class="flex flex-col gap-4">
+<h4 class="font-bold text-yellow-400 mb-2">Legal</h4>
+<a class="text-sky-100/80 hover:text-white hover:translate-x-1 transition-all" href="#">Kebijakan Privasi</a>
+<a class="text-sky-100/80 hover:text-white hover:translate-x-1 transition-all" href="#">Syarat &amp; Ketentuan</a>
+</div>
+<div class="flex flex-col gap-6">
+<h4 class="font-bold text-yellow-400 mb-2">Ikuti Kami</h4>
+<div class="flex gap-4">
+<div class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-white/20 transition-colors cursor-pointer">
+<span class="material-symbols-outlined text-white">share</span>
+</div>
+<div class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-white/20 transition-colors cursor-pointer">
+<span class="material-symbols-outlined text-white">mail</span>
+</div>
+<div class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-white/20 transition-colors cursor-pointer">
+<span class="material-symbols-outlined text-white">call</span>
+</div>
+</div>
+<p class="text-sm text-sky-200/60 mt-4">© 2024 Juice Friend. Segarkan Harimu dengan Penuh Rasa.</p>
+</div>
+</div>
+</footer>
+</body></html>

@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+
+<html lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Juice Friend - Segar Setiap Hari</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Inter:wght@400;500;600&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "primary-fixed": "#3ba8f2",
+                    "on-primary-container": "#00253c",
+                    "on-primary-fixed": "#000000",
+                    "primary-fixed-dim": "#249be3",
+                    "tertiary": "#6149b2",
+                    "inverse-primary": "#3ba8f2",
+                    "tertiary-container": "#b7a4ff",
+                    "inverse-on-surface": "#9a9d9f",
+                    "tertiary-fixed": "#b7a4ff",
+                    "outline": "#737779",
+                    "surface-container-highest": "#d8dee1",
+                    "secondary-dim": "#604e00",
+                    "primary-container": "#3ba8f2",
+                    "on-surface": "#2b2f31",
+                    "primary-dim": "#005481",
+                    "error": "#b31b25",
+                    "secondary-fixed-dim": "#ecc300",
+                    "surface-dim": "#cfd5d8",
+                    "on-primary": "#ebf4ff",
+                    "tertiary-dim": "#543ca5",
+                    "on-secondary-fixed": "#423500",
+                    "on-background": "#2b2f31",
+                    "on-tertiary-container": "#351685",
+                    "surface-container-high": "#dee3e6",
+                    "on-secondary": "#fff2d0",
+                    "surface-container-lowest": "#ffffff",
+                    "surface-bright": "#f4f7f9",
+                    "on-error": "#ffefee",
+                    "tertiary-fixed-dim": "#aa93ff",
+                    "secondary": "#6e5a00",
+                    "on-secondary-fixed-variant": "#635100",
+                    "on-tertiary-fixed-variant": "#3e228e",
+                    "on-tertiary": "#f7f0ff",
+                    "secondary-container": "#fcd000",
+                    "outline-variant": "#aaaeb0",
+                    "secondary-fixed": "#fcd000",
+                    "inverse-surface": "#0b0f10",
+                    "error-dim": "#9f0519",
+                    "background": "#f4f7f9",
+                    "surface-container": "#e4e9eb",
+                    "on-error-container": "#570008",
+                    "surface-variant": "#d8dee1",
+                    "on-tertiary-fixed": "#1b0056",
+                    "on-secondary-container": "#584800",
+                    "error-container": "#fb5151",
+                    "surface-tint": "#006093",
+                    "primary": "#006093",
+                    "surface-container-low": "#edf1f3",
+                    "on-primary-fixed-variant": "#002f4b",
+                    "on-surface-variant": "#585c5e",
+                    "surface": "#f4f7f9"
+            },
+            "borderRadius": {
+                    "DEFAULT": "1rem",
+                    "lg": "2rem",
+                    "xl": "3rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Plus Jakarta Sans"],
+                    "body": ["Plus Jakarta Sans"],
+                    "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .liquid-gradient {
+            background: linear-gradient(135deg, #006093 0%, #3ba8f2 100%);
+        }
+        .glass-nav {
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+    </style>
+</head>
+<body class="bg-surface font-body text-on-surface">
+<!-- Navbar Section -->
+<nav class="fixed top-0 w-full z-50 bg-white/80 dark:bg-slate-900/80 glass-nav shadow-sm dark:shadow-none">
+<div class="max-w-7xl mx-auto flex justify-between items-center px-8 h-20">
+<a class="text-2xl font-black text-sky-700 dark:text-sky-400 tracking-tighter" href="#">Juice Friend</a>
+<div class="hidden md:flex items-center space-gap-8 gap-8">
+<a class="font-bold tracking-tight text-sky-700 dark:text-sky-300 border-b-2 border-sky-500 pb-1 hover:scale-105 transition-transform duration-300" href="#">Beranda</a>
+<a class="font-bold tracking-tight text-slate-500 dark:text-slate-400 hover:text-sky-600 hover:scale-105 transition-transform duration-300" href="#menu">Menu</a>
+<a class="font-bold tracking-tight text-slate-500 dark:text-slate-400 hover:text-sky-600 hover:scale-105 transition-transform duration-300" href="#tentang">Tentang</a>
+<a class="font-bold tracking-tight text-slate-500 dark:text-slate-400 hover:text-sky-600 hover:scale-105 transition-transform duration-300" href="#kontak">Kontak</a>
+</div>
+<button class="bg-secondary-container text-on-secondary-container font-bold py-2.5 px-6 rounded-full hover:scale-105 transition-transform duration-300 active:scale-95">
+                Pesan Sekarang
+            </button>
+</div>
+</nav>
+<!-- Hero Section -->
+<section class="pt-32 pb-20 px-8">
+<div class="max-w-7xl mx-auto">
+<!-- Typography Banner Header -->
+<div class="mb-12 overflow-hidden">
+<div class="flex whitespace-nowrap gap-12 animate-marquee py-4 border-y border-outline-variant/10">
+<span class="text-primary text-xl font-black italic tracking-widest">Segar Setiap Hari • Rasa Alami • Juice Friend</span>
+<span class="text-primary text-xl font-black italic tracking-widest">Segar Setiap Hari • Rasa Alami • Juice Friend</span>
+<span class="text-primary text-xl font-black italic tracking-widest">Segar Setiap Hari • Rasa Alami • Juice Friend</span>
+</div>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+<div>
+<h1 class="text-6xl md:text-7xl font-extrabold text-on-surface leading-[1.1] tracking-tight mb-8">
+                        Jus Segar &amp; Kopi Berkualitas <span class="text-primary">Setiap Hari</span>
+</h1>
+<p class="text-lg text-on-surface-variant max-w-lg mb-10 leading-relaxed">
+                        Dibuat dari bahan pilihan dengan rasa alami dan harga terjangkau. Rasakan sensasi kesegaran buah asli dan aroma kopi premium dalam satu tempat.
+                    </p>
+<div class="flex flex-wrap gap-4">
+<button class="bg-secondary-container text-on-secondary-container text-lg font-bold py-4 px-10 rounded-full hover:scale-105 transition-transform duration-300 shadow-lg shadow-primary/10">
+                            Pesan Sekarang
+                        </button>
+<button class="border-2 border-primary text-primary text-lg font-bold py-4 px-10 rounded-full hover:bg-primary/5 transition-colors">
+                            Lihat Menu
+                        </button>
+</div>
+</div>
+<div class="relative">
+<div class="absolute -top-10 -right-10 w-64 h-64 bg-secondary-container/20 rounded-full blur-3xl"></div>
+<div class="absolute -bottom-10 -left-10 w-72 h-72 bg-primary-container/20 rounded-full blur-3xl"></div>
+<img class="relative w-full h-[500px] object-cover rounded-lg shadow-2xl rotate-2 hover:rotate-0 transition-transform duration-500" data-alt="vibrant cold pressed orange and green juices in glass bottles on a marble surface with fresh fruit slices and soft sunlight" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCTwn_bfUaVcQkRcktCncROw8EZIt2dzly1RklHhFKRzY2PSL9CnnIA95Dj0Zz03xnUzjf0izgrXEgQp9I1kQ90lMMswo75CaipWv0YxhYFx7wlHO2nfkR7XyeywS1hTYTYYqzmmNNSLiCTUJQ_1EgHjT4XXENijeAPmRiQvb1TknjB09TyUht09WdQZGjcMckb8wmFIRcmbTVDuITZWau5BvvjOOBMf7VPtR5YaJ6jbTAXMSQic627Gp0taWJb2NqSSl8jGNzeJLtc"/>
+</div>
+</div>
+</div>
+</section>
+<!-- Typography Highlight -->
+<div class="w-full bg-primary py-12 liquid-gradient">
+<div class="max-w-7xl mx-auto px-8 flex flex-col md:flex-row justify-between items-center gap-8">
+<span class="text-white text-5xl md:text-7xl font-black tracking-tighter">Segar</span>
+<span class="text-secondary-container text-5xl md:text-7xl font-black tracking-tighter">•</span>
+<span class="text-white text-5xl md:text-7xl font-black tracking-tighter">Sehat</span>
+<span class="text-secondary-container text-5xl md:text-7xl font-black tracking-tighter">•</span>
+<span class="text-white text-5xl md:text-7xl font-black tracking-tighter">Berkualitas</span>
+</div>
+</div>
+<!-- Menu Section -->
+<section class="py-24 bg-surface-container-low px-8" id="menu">
+<div class="max-w-7xl mx-auto">
+<div class="text-center mb-20">
+<h2 class="text-4xl md:text-5xl font-black text-on-surface mb-4">Menu Favorit Kami</h2>
+<div class="h-1.5 w-24 bg-secondary-container mx-auto rounded-full"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+<!-- Jus Jeruk -->
+<div class="bg-surface-container-lowest p-6 rounded-lg hover:translate-y-[-8px] transition-transform duration-300 group">
+<div class="mb-6 overflow-hidden rounded-lg">
+<img class="w-full h-64 object-cover group-hover:scale-110 transition-transform duration-500" data-alt="freshly squeezed orange juice in a tall glass with orange slices and mint leaf garnish in bright daylight" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD5D0Xr_6vOKPenyRVfEHFIHsh5erMFM4pnMZGDSWK1udX2rFDNerjyED522udJuiYGL_I1zwgto2Zctg-r8Fa2ZQrUVotsV_YMzA6db7LlcKev1amWtddzXqHr4gdaEwEa4CQDzDpnEYKW9A-ngw-JaKgm2sUXRPojmQ_JQKrDoNaGh9MSZzdPdcM5yTbZLJz3-34nnILUcwPQVuO_t8UGW0tO4DkSmYce7iR1Yap_-IuOhh0YY9thrUstH_ano1tL4DpgfXrIqd6D"/>
+</div>
+<div class="flex justify-between items-start mb-2">
+<h3 class="text-2xl font-bold text-on-surface">Jus Jeruk</h3>
+<span class="bg-tertiary-container text-on-tertiary-container text-sm font-bold px-3 py-1 rounded-full">Fresh</span>
+</div>
+<p class="text-primary font-bold text-xl font-label">IDR 12K</p>
+</div>
+<!-- Jus Alpukat -->
+<div class="bg-surface-container-lowest p-6 rounded-lg hover:translate-y-[-8px] transition-transform duration-300 group">
+<div class="mb-6 overflow-hidden rounded-lg">
+<img class="w-full h-64 object-cover group-hover:scale-110 transition-transform duration-500" data-alt="creamy avocado smoothie in a glass with chocolate syrup drizzle and avocado slice background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCJXjuXnVOpULjVPJnBdLmUBmkjQDRju_Q0MNkc1nwe5oGpa_j5W76xGEhFO78O3I2Rfp8TMXojfoto3Vvrm4BZy68M37RwN0A7fTCGijtTT_PYfkok2TYjmAYC9B5D0N_T9VAz4REk9wnq-NsoOuGWUPee1iVzGPIl37u4nGNrTfCV6gfDBJfGm2m48w9eIObWCLRfqcYEq_HUxBhOW-BWmpgcCMoE2Dq7Cki3asBw-TX7boFNLDH02s-NeAzkCL5AHp685u8rwWGv"/>
+</div>
+<div class="flex justify-between items-start mb-2">
+<h3 class="text-2xl font-bold text-on-surface">Jus Alpukat</h3>
+<span class="bg-tertiary-container text-on-tertiary-container text-sm font-bold px-3 py-1 rounded-full">Best Seller</span>
+</div>
+<p class="text-primary font-bold text-xl font-label">IDR 15K</p>
+</div>
+<!-- Jus Stroberi -->
+<div class="bg-surface-container-lowest p-6 rounded-lg hover:translate-y-[-8px] transition-transform duration-300 group">
+<div class="mb-6 overflow-hidden rounded-lg">
+<img class="w-full h-64 object-cover group-hover:scale-110 transition-transform duration-500" data-alt="vibrant red strawberry juice in a glass with whole strawberries and crushed ice in natural morning light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCyRfIRU2NbJmzaQ_2Wx9AZP3mPamZJgFF87JfD7HGREKn8UDnRGE6Py6_u0NtWWpoNGz1rn-t7FukuZMU76BI2x7u6vEOQeagFg-GBkAccPHsSMdkws81jtuw17MY7uD1BkfbDnFYAYoRYLMwFXn6IL4Oo-nWPTTEfowOmT4b90LWaViy3FEDwl_5qOfJmf3Pfy9o2AGHs2maIU80OjyCTn3V8nLaPWeoRFqjtjGMVrPfR7_sS3EJmcN9AWNJMQOWD2PgLsATzju_9"/>
+</div>
+<div class="flex justify-between items-start mb-2">
+<h3 class="text-2xl font-bold text-on-surface">Jus Stroberi</h3>
+<span class="bg-tertiary-container text-on-tertiary-container text-sm font-bold px-3 py-1 rounded-full">Organic</span>
+</div>
+<p class="text-primary font-bold text-xl font-label">IDR 14K</p>
+</div>
+<!-- Es Americano -->
+<div class="bg-surface-container-lowest p-6 rounded-lg hover:translate-y-[-8px] transition-transform duration-300 group">
+<div class="mb-6 overflow-hidden rounded-lg">
+<img class="w-full h-64 object-cover group-hover:scale-110 transition-transform duration-500" data-alt="iced black coffee americano in a clear glass with condensation and floating ice cubes on a wood table" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA--UkseslKCW_pX0SybYity56TbenCQtEvdu_y3PirEZKA_ArtUx3qa0RjuT5AmN9pnYXRMI7jbTcOsmFDKqUAfadWp66k6yiKAR3_2EntZEElyvpAs-_DYM_-m-dUETOcZ4WgWW2MDMFGwSMzC9oFrEms-ig0D3aJA_61JHZV0WsUa-uLsCWhOBJqawZ2KckUvQOZVaQR1GirxJR02qd_JCL19oeEn2fgH2GId19MAKy7-ksrsx5DbKN8tt-U0bLNTEzUEXYgB6B1"/>
+</div>
+<div class="flex justify-between items-start mb-2">
+<h3 class="text-2xl font-bold text-on-surface">Es Americano</h3>
+</div>
+<p class="text-primary font-bold text-xl font-label">IDR 18K</p>
+</div>
+<!-- Cappuccino -->
+<div class="bg-surface-container-lowest p-6 rounded-lg hover:translate-y-[-8px] transition-transform duration-300 group">
+<div class="mb-6 overflow-hidden rounded-lg">
+<img class="w-full h-64 object-cover group-hover:scale-110 transition-transform duration-500" data-alt="hot cappuccino with creamy foam and latte art in a ceramic cup on a rustic cafe table" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAU5KuxzH5dGdHDPS4fPdRLbYTOKgTAhH5fNI9Nf_TvRqBh5AlpvftbLjNYsmolEXuDQ9qz-EoK4cQ0976GNXx2th9QxVfDHyWezJq3ZX8WWM3f_MjzSEAdo1xwYFKR5PKQ3p-bLUtDg3rubl5hRuuHloNF_JuMbdXgHYqvkJ4uZdlSNNw0pyF3qaIdMJuG1y2QQQ0dKGRSMvpuPOOjEpxYyZFuQ0ve6UXb223JkxdgL-GabAt8LZLmV9UkHvCzCwzcLGu4td96-yIs"/>
+</div>
+<div class="flex justify-between items-start mb-2">
+<h3 class="text-2xl font-bold text-on-surface">Cappuccino</h3>
+</div>
+<p class="text-primary font-bold text-xl font-label">IDR 20K</p>
+</div>
+<!-- Caramel Latte -->
+<div class="bg-surface-container-lowest p-6 rounded-lg hover:translate-y-[-8px] transition-transform duration-300 group">
+<div class="mb-6 overflow-hidden rounded-lg">
+<img class="w-full h-64 object-cover group-hover:scale-110 transition-transform duration-500" data-alt="iced caramel latte with layers of milk coffee and caramel sauce drizzled on the inside of the glass" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAVQUWIMmuoycRCJO15eMhQcgVjYP5WKvG8rOCWjXtD1SZSBRY-wZxuPQ-1dgEDZgJGF2jn14Gog3BkEbU-V5uPgt0S6m9-jlCQCPl_Im8RJPb5QEdGB6qTLbcHAauvYm3cAS5-lgQHynp3mqf63gxc-kMRzIwhbZ-Bv1YOixp92azVDUgX9lIzSSvMZMKdbjeQK7QUBo918L2Y6VshHRsMiFq_sBnv2VSMBDinQFRmQK38GCgee_Z09dNcxnFZJUM9VI2Am4qRkEij"/>
+</div>
+<div class="flex justify-between items-start mb-2">
+<h3 class="text-2xl font-bold text-on-surface">Caramel Latte</h3>
+</div>
+<p class="text-primary font-bold text-xl font-label">IDR 22K</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Typography Banner -->
+<div class="bg-secondary-container py-16 text-center overflow-hidden">
+<h2 class="text-3xl md:text-5xl font-black text-on-secondary-container uppercase tracking-widest italic">
+            Dibuat Segar Setiap Hari Untuk Anda
+        </h2>
+</div>
+<!-- About Section -->
+<section class="py-24 px-8 overflow-hidden" id="tentang">
+<div class="max-w-7xl mx-auto">
+<div class="flex flex-col lg:flex-row gap-20 items-center">
+<div class="w-full lg:w-1/2 relative">
+<div class="absolute inset-0 bg-primary/10 rounded-xl -rotate-3 scale-105"></div>
+<img class="relative z-10 w-full h-[600px] object-cover rounded-xl shadow-xl" data-alt="overhead view of professional kitchen preparing fresh fruit and vegetables for juice extraction in a bright airy studio" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDlYRoccyZrkv8eFa-dsKW37KPjwfsf446SHOL3yIvWEir7uMIWnD9o1iiGi5qE4psyRRpcGNhRzD5GiFATg-Ym7fh2M71qIrDY8Tj4S7WBNd__5xCN7c9G8ICZwZfvK3XQDCzxYAV3xyX4J-794OwT53BzLl8xmFTeAtUYOHUdAGjDR7qdNZl62bNYZTF-I3RDGTsMGWKImho3ulKtAbq0YkDTk8BBhB4U55vF3khY-UkMFWNPfAEiO8HSNZ1hnKDOquT2kzsz6eGd"/>
+</div>
+<div class="w-full lg:w-1/2">
+<h2 class="text-4xl md:text-5xl font-black text-on-surface mb-8">Tentang Juice Friend</h2>
+<p class="text-xl text-on-surface-variant leading-relaxed mb-8">
+                        Juice Friend menyediakan minuman jus segar dan kopi berkualitas tinggi yang diracik khusus untuk memenuhi kebutuhan gaya hidup sehat Anda. Kami percaya bahwa kesehatan bermula dari apa yang Anda konsumsi setiap hari.
+                    </p>
+<p class="text-xl text-on-surface-variant leading-relaxed mb-10">
+                        Setiap gelas jus kami menggunakan 100% buah asli tanpa pemanis buatan berlebih, dan biji kopi kami dipilih dari petani lokal terbaik untuk memastikan setiap tegukan memberikan energi positif bagi hari Anda.
+                    </p>
+<div class="grid grid-cols-2 gap-8">
+<div>
+<p class="text-4xl font-black text-primary mb-2">100%</p>
+<p class="text-on-surface-variant font-bold">Bahan Alami</p>
+</div>
+<div>
+<p class="text-4xl font-black text-primary mb-2">12k+</p>
+<p class="text-on-surface-variant font-bold">Pelanggan Puas</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Contact Section -->
+<section class="py-24 bg-surface-container-low px-8" id="kontak">
+<div class="max-w-7xl mx-auto">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-20">
+<div>
+<h2 class="text-4xl md:text-5xl font-black text-on-surface mb-8">Kontak Kami</h2>
+<p class="text-lg text-on-surface-variant mb-12">Punya pertanyaan atau ingin melakukan pesanan dalam jumlah besar? Hubungi kami melalui saluran di bawah ini.</p>
+<div class="space-y-8">
+<div class="flex items-center gap-6 group">
+<div class="w-14 h-14 bg-white rounded-full flex items-center justify-center text-primary shadow-sm group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-3xl">chat</span>
+</div>
+<div>
+<p class="text-sm font-label text-on-surface-variant uppercase tracking-widest font-bold">WhatsApp</p>
+<p class="text-xl font-bold">+62 812-3456-7890</p>
+</div>
+</div>
+<div class="flex items-center gap-6 group">
+<div class="w-14 h-14 bg-white rounded-full flex items-center justify-center text-primary shadow-sm group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-3xl">photo_camera</span>
+</div>
+<div>
+<p class="text-sm font-label text-on-surface-variant uppercase tracking-widest font-bold">Instagram</p>
+<p class="text-xl font-bold">@juicefriend.id</p>
+</div>
+</div>
+<div class="flex items-center gap-6 group">
+<div class="w-14 h-14 bg-white rounded-full flex items-center justify-center text-primary shadow-sm group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-3xl">mail</span>
+</div>
+<div>
+<p class="text-sm font-label text-on-surface-variant uppercase tracking-widest font-bold">Email</p>
+<p class="text-xl font-bold">halo@juicefriend.com</p>
+</div>
+</div>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-10 md:p-12 rounded-lg shadow-xl shadow-primary/5">
+<form class="space-y-6">
+<div>
+<label class="block text-sm font-bold text-on-surface mb-2 px-1">Nama Lengkap</label>
+<input class="w-full bg-surface-container-low border-none rounded-lg p-4 focus:ring-2 focus:ring-primary outline-none transition-all" placeholder="Masukkan nama Anda" type="text"/>
+</div>
+<div>
+<label class="block text-sm font-bold text-on-surface mb-2 px-1">Pesan Anda</label>
+<textarea class="w-full bg-surface-container-low border-none rounded-lg p-4 focus:ring-2 focus:ring-primary outline-none transition-all" placeholder="Tulis pesan Anda di sini..." rows="4"></textarea>
+</div>
+<button class="w-full bg-primary text-white font-bold py-4 rounded-full hover:bg-primary-dim transition-colors shadow-lg shadow-primary/20">
+                            Kirim Pesan
+                        </button>
+</form>
+</div>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-sky-600 dark:bg-sky-900 w-full py-16">
+<div class="max-w-7xl mx-auto px-8 grid grid-cols-1 md:grid-cols-4 gap-12 font-['Plus_Jakarta_Sans'] text-white">
+<div class="md:col-span-2">
+<a class="text-3xl font-black text-white italic tracking-tighter mb-6 block" href="#">Juice Friend</a>
+<p class="text-sky-100/80 max-w-md leading-relaxed">
+                    Menyediakan pilihan minuman sehat yang menyegarkan untuk menunjang aktivitas harian Anda. Kualitas buah segar dan kopi pilihan adalah janji kami.
+                </p>
+</div>
+<div>
+<h4 class="text-yellow-400 font-bold mb-6">Navigasi</h4>
+<ul class="space-y-4">
+<li><a class="text-sky-100/80 hover:text-white hover:translate-x-1 transition-all block" href="#">Beranda</a></li>
+<li><a class="text-sky-100/80 hover:text-white hover:translate-x-1 transition-all block" href="#menu">Menu</a></li>
+<li><a class="text-sky-100/80 hover:text-white hover:translate-x-1 transition-all block" href="#tentang">Tentang</a></li>
+<li><a class="text-sky-100/80 hover:text-white hover:translate-x-1 transition-all block" href="#kontak">Kontak</a></li>
+</ul>
+</div>
+<div>
+<h4 class="text-yellow-400 font-bold mb-6">Legalitas</h4>
+<ul class="space-y-4">
+<li><a class="text-sky-100/80 hover:text-white hover:translate-x-1 transition-all block" href="#">Kebijakan Privasi</a></li>
+<li><a class="text-sky-100/80 hover:text-white hover:translate-x-1 transition-all block" href="#">Syarat &amp; Ketentuan</a></li>
+</ul>
+</div>
+</div>
+<div class="max-w-7xl mx-auto px-8 mt-16 pt-8 border-t border-white/10 text-center">
+<p class="text-sky-100/60 text-sm">
+                © 2026 Juice Friend. Segarkan Harimu dengan Penuh Rasa.
+            </p>
+</div>
+</footer>
+<!-- FAB for mobile focus -->
+<button class="fixed bottom-8 right-8 bg-secondary-container text-on-secondary-container p-5 rounded-full shadow-2xl md:hidden hover:scale-110 transition-transform active:scale-95 z-50">
+<span class="material-symbols-outlined text-3xl" style="font-variation-settings: 'FILL' 1;">shopping_cart</span>
+</button>
+</body></html>
